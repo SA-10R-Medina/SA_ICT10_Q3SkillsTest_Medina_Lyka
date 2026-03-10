@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Account Creation</title>
+
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    
+    <link rel="stylesheet"
+          href="https://pyscript.net/releases/2025.7.3/core.css">
+    <script type="module"
+            src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+
+    <style>
+        body {background:#f8f9fa;}
+        .card {border:3px solid #dc3545;}
+        .alert-danger {
+            background:#ffebeb;
+            border:2px solid #dc3545;
+            color:#a70000;
+            font-weight:600;
+            animation:shake .3s ease-in-out infinite alternate;
+        }
+        @keyframes shake {from{transform:translateX(-2px)} to{transform:translateX(2px)}}
+        .btn-danger {background:#dc3545; border-color:#a30000;}
+        .secret {margin-top:1rem; font-size:.9rem; color:#555;}
+    </style>
+</head>
+<body class="d-flex justify-content-center align-items-center vh-100">
+    <div class="card p-4" style="width:380px;">
+        <h3 class="text-center mb-3">Create Account</h3>
+
+        <form>
+            <div class="mb-3">
+                <input id="username" class="form-control"
+                       placeholder="Username" type="text">
+            </div>
+
+            <div class="mb-3">
+                <input id="password" class="form-control"
+                       placeholder="Password" type="password">
+            </div>
+
+            <div class="d-grid">
+                <input type="button"
+                       py-click="account_creation"
+                       value="Sign up"
+                       class="btn btn-danger">
+            </div>
+        </form>
+
+        
+        <div id="output"    class="mt-3 text-center"></div>
+        <div id="secret-note" class="secret text-center"></div>
+        <div id="found-it"   class="mt-3 text-center"></div>
+    </div>
+
+    
+    <py-script src="main.py"></py-script>
+</body>
+</html>
